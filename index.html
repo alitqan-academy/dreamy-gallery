@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f5ef">
+<meta name="description" content="Dreamy Gallery — Make Life More Beautiful.">
+<title>Dreamy Gallery | Make Life More Beautiful</title>
+<style>
+:root{--ink:#29271f;--muted:#777166;--cream:#f8f5ef;--paper:#fffdf9;--gold:#b79a68;--line:#e8e0d4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,sans-serif}a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.announcement{background:var(--ink);color:#f8f3e9;text-align:center;padding:10px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font:28px Georgia,serif;letter-spacing:.02em}.logo span{color:var(--gold)}.links{display:flex;gap:28px;color:#625d54;font-size:13px}.links a:hover{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:64px 0 78px}.eyebrow{font-size:10px;font-weight:bold;letter-spacing:.23em;text-transform:uppercase;color:var(--gold)}
+h1{font:normal clamp(44px,6vw,74px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:18px 0}h1 em{color:var(--gold);font-weight:normal}.intro{max-width:450px;color:var(--muted);font-size:15px;line-height:1.9}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:14px 21px;border:1px solid var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase;transition:.2s}.btn.dark{background:var(--ink);color:white}.btn:hover{background:var(--gold);border-color:var(--gold);color:white;transform:translateY(-2px)}
+.hero-photo{position:relative;min-height:430px;background:#e9e0d2}.hero-photo img{width:100%;height:430px;object-fit:cover;display:block}.photo-caption{position:absolute;bottom:18px;left:18px;background:#fffdf0ed;padding:14px 18px;font:italic 17px Georgia,serif}
+.section{padding:58px 0 72px}.section.white{background:var(--paper)}.heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px}.heading h2,.story h2{font:normal 37px Georgia,serif;margin:9px 0 0}.heading p{color:var(--muted);font-size:12px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{min-height:145px;padding:22px;background:#eee7dc;display:flex;flex-direction:column;justify-content:end;transition:.2s}.category:nth-child(2){background:#e7e8e1}.category:nth-child(3){background:#eee3df}.category:nth-child(4){background:#e7e1d5}.category:hover{transform:translateY(-4px)}.category small{font-size:10px;color:#89795e;letter-spacing:.16em;text-transform:uppercase}.category strong{font:25px Georgia,serif;margin-top:8px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:white;border:1px solid var(--line)}.product img{display:block;width:100%;height:255px;object-fit:cover;background:#eee8de}.info{padding:18px}.info small{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}.info h3{font:23px Georgia,serif;margin:8px 0}.info p{font-size:13px;line-height:1.7;color:var(--muted);min-height:44px}.info .btn{width:100%;margin-top:8px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;padding:75px 0}.story p{color:var(--muted);font-size:14px;line-height:1.9}.quote{background:#e9e0d2;padding:38px;font:italic 27px/1.5 Georgia,serif;color:#5b5041}
+.footer{background:var(--ink);color:#f7f2e8;padding:35px 0}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot p{font-size:12px;color:#c8c0b2}.wa{position:fixed;right:18px;bottom:18px;z-index:5;border-radius:30px;background:#246b4b;color:white;padding:14px 18px;font-size:13px;box-shadow:0 8px 25px #0002}.hint{font-size:11px;color:var(--muted);margin-top:15px}
+@media(max-width:760px){.wrap{width:calc(100% - 30px)}.nav{height:68px}.logo{font-size:23px}.links{gap:13px;font-size:11px}.hero{grid-template-columns:1fr;gap:28px;padding:44px 0 55px}.hero-photo,.hero-photo img{height:310px;min-height:310px}.categories{grid-template-columns:1fr 1fr}.heading{display:block}.heading p{margin-top:10px}.products{grid-template-columns:1fr 1fr;gap:12px}.product img{height:170px}.info{padding:13px}.info h3{font-size:19px}.info p{font-size:12px}.story{grid-template-columns:1fr;gap:22px;padding:55px 0}.foot{align-items:flex-start;flex-direction:column}}
+@media(max-width:420px){.links a:nth-child(2){display:none}.products{grid-template-columns:1fr}.product img{height:230px}}
+</style>
+</head>
+<body>
+<div class="announcement">Thoughtful finds · Lovely moments · Welcome to Dreamy Gallery</div>
+<header class="wrap nav"><a class="logo" href="#">Dreamy <span>Gallery</span></a><nav class="links"><a href="#collections">Collections</a><a href="#featured">Featured</a><a href="#story">Our story</a></nav></header>
+<main>
+<section class="wrap hero">
+<div><div class="eyebrow">Curated with care</div><h1>Make Life<br><em>More Beautiful.</em></h1><p class="intro">Discover lovely finds for everyday living, thoughtful gifting and all the little moments worth making special.</p><div class="buttons"><a class="btn dark" href="#collections">Explore collections</a><a class="btn" href="#featured">Discover more</a></div></div>
+<div class="hero-photo"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=85" alt="Elegant lifestyle and interior details"><div class="photo-caption">Thoughtful details. Timeless charm.</div></div>
+</section>
+<section class="wrap section" id="collections"><div class="heading"><div><div class="eyebrow">Find your favourite</div><h2>Explore collections</h2></div><p>Beautiful choices for every style and occasion</p></div><div class="categories">
+<a class="category" href="#featured"><small>Collection 01</small><strong>Crockery</strong></a><a class="category" href="#featured"><small>Collection 02</small><strong>Home Decor</strong></a><a class="category" href="#featured"><small>Collection 03</small><strong>Gift Ideas</strong></a><a class="category" href="#featured"><small>Collection 04</small><strong>Everyday Finds</strong></a></div></section>
+<section class="section white" id="featured"><div class="wrap"><div class="heading"><div><div class="eyebrow">A closer look</div><h2>Featured finds</h2></div><p>Message us for product details and availability</p></div><div class="products">
+<article class="product"><img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=85" alt="Elegant ceramic tableware"><div class="info"><small>Tableware</small><h3>Elegant Dinnerware</h3><p>Beautiful table pieces for everyday meals and special gatherings.</p><a class="btn" href="https://wa.me/8801886308161?text=Hello%20Dreamy%20Gallery%2C%20please%20share%20details%20about%20Elegant%20Dinnerware.">Ask on WhatsApp</a></div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=85" alt="Decorative ceramic vase"><div class="info"><small>Home accents</small><h3>Decorative Pieces</h3><p>Small details that bring warmth and character to your space.</p><a class="btn" href="https://wa.me/8801886308161?text=Hello%20Dreamy%20Gallery%2C%20please%20share%20details%20about%20Decorative%20Pieces.">Ask on WhatsApp</a></div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1603199506016-b9a594b593c0?auto=format&fit=crop&w=800&q=85" alt="Thoughtful gift selection"><div class="info"><small>Gift edit</small><h3>Thoughtful Gifts</h3><p>Find a lovely surprise for celebrations and meaningful moments.</p><a class="btn" href="https://wa.me/8801886308161?text=Hello%20Dreamy%20Gallery%2C%20please%20share%20your%20gift%20collection.">Ask on WhatsApp</a></div></article>
+</div><p class="hint">Product images are sample visuals for this first draft. We can replace them with your own product photos later.</p></div></section>
+<section class="wrap story" id="story"><div><div class="eyebrow">The Dreamy Gallery touch</div><h2>Little things. Lovely living.</h2><p>At Dreamy Gallery, we believe the right details can make ordinary moments feel special. Explore a growing selection of crockery, decor and thoughtfully chosen finds — with friendly service online and in person.</p><a class="btn dark" href="https://wa.me/8801886308161?text=Hello%20Dreamy%20Gallery%2C%20I%20would%20like%20to%20know%20more.">Talk to us</a></div><div class="quote">“Make Life More Beautiful.”<br><span style="font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#89795e">Dreamy Gallery</span></div></section>
+</main>
+<footer class="footer"><div class="wrap foot"><div class="logo">Dreamy <span>Gallery</span></div><p>Make Life More Beautiful. · © <span id="year"></span> Dreamy Gallery</p></div></footer>
+<a class="wa" href="https://wa.me/8801886308161?text=Hello%20Dreamy%20Gallery%2C%20I%20am%20interested%20in%20your%20products." target="_blank" rel="noopener">WhatsApp us ↗</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
