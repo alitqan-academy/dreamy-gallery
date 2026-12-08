@@ -1,0 +1,1 @@
+Dreamy Gallery website update\n\nUpload index.html and all three dinner-set PNG files to the ROOT of your GitHub repository (alitqan-academy/dreamy-gallery), replacing the existing index.html. Keep the image filenames exactly as provided. Then commit directly to main. GitHub Pages will publish the update automatically.\n
